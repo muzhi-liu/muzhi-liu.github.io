@@ -14,6 +14,17 @@
         any separations occurred, while their Republican giving showed no comparable decline. The
         pattern suggests that employment threats can reduce publicly disclosed opposition giving.
 
+    - title: "Partisan Fortunes: AI Stock Returns and Campaign Giving"
+      status: Work in progress
+      description: >-
+        When an industry becomes associated with a political party, does economic news about it
+        shape political participation, and is the response symmetric for good and bad news?
+        Looking at AI stock returns and campaign giving, I find that when AI stocks outperform, the
+        Republican share of contributions in places more exposed to AI firms rises more under Trump
+        than under Biden. Under Trump, there is also suggestive evidence that Republican giving in
+        exposed places rises after AI stocks underperform, a pattern that departs from the
+        symmetric reward-and-punishment logic of economic voting.
+
     - title: "Buying American Abroad: Political Identity and Consumer Choice"
       coauthors: [Donald P. Green]
       status: Work in progress
@@ -21,14 +32,6 @@
         Does America's standing in the world shape what consumers abroad buy? Using household-level
         purchase panels, we study how shifts in the United States' global reputation affect demand
         for American products.
-
-    - title: "Claiming Corporate Success: Economic Exposure and Support for the Incumbent Party"
-      status: Work in progress
-      description: >-
-        Does a president's public claim of credit for a company's success change political giving
-        in the places where that company employs people? I combine LLM-coded presidential credit
-        claims with local employment and stock-compensation exposure to publicly listed firms and
-        with campaign-contribution records.
 
 - section: AI Evaluation and Measurement
   projects:

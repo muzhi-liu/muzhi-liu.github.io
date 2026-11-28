@@ -21,7 +21,7 @@ latest_posts:
 
 I am a Ph.D. student in Political Science at Columbia University, where I am also pursuing an M.A. in Statistics. I work on causal inference in political economy, AI evaluation, and LLM-based measurement.
 
-In political economy, I study how politics and economic life shape each other: how the threat of federal job cuts under DOGE changed government workers' campaign giving, how America's global reputation affects demand for American products abroad, and whether a president's claims of credit for corporate success move political support in the places where those companies employ people.
+In political economy, I study how politics and economic life shape each other: how the threat of federal job cuts under DOGE changed government workers' campaign giving, whether campaign giving responds symmetrically to good and bad news about the AI industry, and how America's global reputation affects demand for American products abroad.
 
 In my work on AI, I study how AI assistants adapt to what they know about their users, and what that means for who can do good research. One project tests whether an LLM's research advice becomes stronger, not just more technical, when it remembers that a user has more mathematical training; another models how generative AI lowers some barriers to cross-disciplinary research more than others. I also use LLMs as measurement tools, for example to study how foreign-language publics discuss political violence in the United States.
 
