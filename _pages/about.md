@@ -28,4 +28,5 @@ In my work on AI, I study how AI assistants adapt to what they know about their 
 I continue to work on electoral behavior as well, with projects on Latino voters and on how circadian misalignment affects the cost of voting.
 
 I hold a B.A. in Political Science from Emory University. Alongside my substantive work, I am developing a research interest in statistical methodology, especially for causal inference and LLM-based measurement.
+
 My research has been supported by the Institute for Humane Studies and APSA's Centennial Center.
